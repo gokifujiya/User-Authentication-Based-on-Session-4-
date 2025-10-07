@@ -1,27 +1,14 @@
-# Dependencies & build
 /vendor/
 /node_modules/
-
-# Local configs & secrets
-.env
-.env.*
-/config/database.php
-
-# Runtime / uploads / caches
-/public/uploads/
-/public/thumbnails/
-/storage/
-/cache/
-/logs/
-/tmp/
-/temp-backup/
-
-# IDE/editor
-.vscode/
-.idea/
-*.swp
-
-# OS junk
+/public/media/*
+/public/*.log
+*.log
 .DS_Store
 Thumbs.db
 
+# local environment
+.env
+.env.*
+
+# app secrets (keep example file committed, ignore real secrets)
+config/database.php
