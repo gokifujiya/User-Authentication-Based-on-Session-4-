@@ -1,0 +1,1 @@
+Refactor CharacterSeeder to stream inserts (SEED_COUNT configurable, memory-friendly)
